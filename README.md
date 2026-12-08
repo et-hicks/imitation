@@ -1,6 +1,6 @@
-# Imitation
+# EthanHicks.com
 
-A Next.js application featuring a Twitter clone, flashcard system, games, and more. Deployed to Fly.io with Supabase for auth and PostgreSQL for data.
+Ethan Hicks's personal website, live at [ethanhicks.com](https://ethanhicks.com). Built with Next.js, it features a Twitter clone, flashcard system, games, and more. Deployed to Fly.io with Supabase for auth and PostgreSQL for data.
 
 **Contributors:** Mubassera Subah, Ethan Hicks, Thalia Matos
 
@@ -78,7 +78,7 @@ npm run test:e2e      # End-to-end tests (Playwright)
 
 ## Deployment
 
-Pushing to `main` triggers a GitHub Actions workflow that deploys to Fly.io.
+Pushing to `master` triggers a GitHub Actions workflow that deploys to Fly.io.
 
 ```bash
 fly deploy --remote-only

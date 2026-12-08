@@ -1,4 +1,4 @@
--- Database schema for Imitation API
+-- Database schema for the ethanhicks.com API
 -- Run this to initialize the database structure
 
 -- Users table

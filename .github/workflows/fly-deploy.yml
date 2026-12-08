@@ -1,4 +1,4 @@
-# Fly.io deployment for the Next.js app (imitation-broken-dawn-9001)
+# Fly.io deployment for ethanhicks.com (Fly app: imitation-broken-dawn-9001)
 # See https://fly.io/docs/app-guides/continuous-deployment-with-github-actions/
 
 name: Fly Deploy
